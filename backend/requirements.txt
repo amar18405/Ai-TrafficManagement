@@ -1,0 +1,7 @@
+flask
+flask-cors
+opencv-python
+requests
+numpy
+google-cloud-vision
+ultralytics
